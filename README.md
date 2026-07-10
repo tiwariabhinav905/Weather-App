@@ -32,3 +32,5 @@ python main.py
 
 Replace the API key with your own OpenWeatherMap API key before running the application.
 
+## Intern ID - CITS4947
+
